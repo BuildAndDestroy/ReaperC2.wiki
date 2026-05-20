@@ -7,7 +7,8 @@ ReaperC2 is a C2 framework with a **beacon HTTP API** and an **operator admin pa
 | Topic | Description |
 |-------|-------------|
 | [Installation](installation) | Prerequisites, building from source, MongoDB seeding |
-| [Usage](usage) | Environment variables, listeners, operator UI overview |
+| [Usage](usage) | Environment variables, listeners, operator UI summary |
+| [Operator guide](operator-guide) | What each admin page does (Engagements, Beacons, Commands, …) |
 | [Docker Compose](docker-compose) | Local full stack with MongoDB |
 | [Kubernetes](kubernetes) | Cluster deployment, manifests, admin access patterns |
 
