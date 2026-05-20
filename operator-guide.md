@@ -49,3 +49,4 @@ Use the **section tabs** above to open Engagements, Beacons, Commands, and the r
 | [All logs](operator-guide-all-logs) | `/logs` (admins) |
 | [Users](operator-guide-users) | `/users` (admins) |
 | [Account](operator-guide-account) | `/account` |
+| [Operator AI](operator-guide-ai) | Right-side panel (or `/ai` to open) |
